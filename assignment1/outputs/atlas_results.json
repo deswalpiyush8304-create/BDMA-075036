@@ -1,0 +1,43 @@
+{
+  "raw": 6000,
+  "clean": 5765,
+  "uniqueClean": 5765,
+  "points": 86301,
+  "duplicateExtra": 61,
+  "pointTypes": {
+    "string": 55,
+    "null": 56,
+    "int": 5889
+  },
+  "negative": 59,
+  "orphanMatch": 60,
+  "paddedRole": 54,
+  "topTeams": [
+    {
+      "_id": 1,
+      "n": 290,
+      "points": 4404
+    },
+    {
+      "_id": 13,
+      "n": 288,
+      "points": 4368
+    },
+    {
+      "_id": 20,
+      "n": 289,
+      "points": 4352
+    },
+    {
+      "_id": 4,
+      "n": 288,
+      "points": 4340
+    },
+    {
+      "_id": 10,
+      "n": 288,
+      "points": 4339
+    }
+  ],
+  "pythonMatched": true
+}

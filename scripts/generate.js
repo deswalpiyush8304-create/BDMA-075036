@@ -1,0 +1,9 @@
+// Original deterministic synthetic data. Run with mongosh --file on a fresh dedicated database only.
+const A=db.getSiblingDB("bdma_075036_a1"), B=db.getSiblingDB("bdma_075036_a2");
+function insert(c,d){if(c.countDocuments({})!==0)throw Error("Refusing to overwrite existing "+c.getName());for(let i=0;i<d.length;i+=400)c.insertMany(d.slice(i,i+400));}
+const teams=Array.from({length:20},(_,i)=>({_id:i+1,name:"League Club "+(i+1)}));
+const players=Array.from({length:500},(_,i)=>({_id:i+1,teamId:Math.floor(i/25)+1,name:"Player "+(i+1)}));
+const matches=Array.from({length:2000},(_,i)=>({_id:i+1,home:i%20+1,away:(i%20+1+Math.floor(i/20)%19)%20+1,day:"2025-"+String(i%12+1).padStart(2,"0")+"-"+String(i%28+1).padStart(2,"0")}));
+const perf=Array.from({length:6000},(_,i)=>{let m=matches[i%2000],p=(m.home-1)*25+Math.floor(i/2000)+1;return {_id:i+1,eventId:i%97===0&&i>0?i:i+1,matchId:i%101===0?9999:m._id,playerId:p,points:i%103===0?-1:i%107===0?null:i%109===0?String(i%31):i%31,role:i%113===0?" starter ":"starter"}});
+const loans=Array.from({length:10000},(_,i)=>{let product=["Personal","Auto","Education"][i%3],risk=["Low","Medium","High"][Math.floor(i/3)%3],principal=10000+(i%91)*1000,def=(Math.floor(i/9)%100)<[4,10,22][Math.floor(i/3)%3],received=def?Math.floor(principal*.65):Math.floor(principal*[1.19,1.12,1.15][i%3]);return {_id:i+1,loanId:i%97===0&&i>0?i:i+1,product:i%113===0?" "+product.toLowerCase()+" ":product,risk,principal:i%101===0?-1:i%107===0?null:i%109===0?String(principal):principal,received,defaulted:def,year:2025}});
+insert(A.teams,teams);insert(A.players,players);insert(A.matches,matches);insert(A.performances_raw,perf);insert(B.loans_raw,loans);

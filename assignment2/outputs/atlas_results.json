@@ -1,0 +1,67 @@
+{
+  "raw": 10000,
+  "clean": 9705,
+  "uniqueClean": 9705,
+  "defaults": 1240,
+  "principal": 533544000,
+  "received": 581235089,
+  "duplicateExtra": 103,
+  "principalTypes": {
+    "null": 93,
+    "string": 91,
+    "int": 9816
+  },
+  "negative": 100,
+  "paddedProduct": 89,
+  "risk": [
+    {
+      "risk": "High",
+      "n": 3233,
+      "defaults": 752,
+      "principal": 178011000,
+      "received": 184369183,
+      "defaultRate": 23.26012991030003
+    },
+    {
+      "risk": "Low",
+      "n": 3236,
+      "defaults": 139,
+      "principal": 177702000,
+      "received": 201399408,
+      "defaultRate": 4.295426452410383
+    },
+    {
+      "risk": "Medium",
+      "n": 3236,
+      "defaults": 349,
+      "principal": 177831000,
+      "received": 195466498,
+      "defaultRate": 10.784919653893695
+    }
+  ],
+  "product": [
+    {
+      "product": "auto",
+      "n": 3234,
+      "principal": 177917000,
+      "received": 188656320,
+      "netReturn": 6.036140447512042
+    },
+    {
+      "product": "education",
+      "n": 3236,
+      "principal": 178202000,
+      "received": 193556839,
+      "netReturn": 8.616535729116396
+    },
+    {
+      "product": "personal",
+      "n": 3235,
+      "principal": 177425000,
+      "received": 199021930,
+      "netReturn": 12.172427786388615
+    }
+  ],
+  "pythonMatched": true,
+  "rateNote": "Rates calculated from executed grouped sums and counts"
+}

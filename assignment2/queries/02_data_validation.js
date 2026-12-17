@@ -1,0 +1,2 @@
+const d=db.getSiblingDB("bdma_075036_a2");
+printjson(d.loans_raw.aggregate([{$facet:{duplicates:[{$group:{_id:"$loanId",n:{$sum:1}}},{$match:{n:{$gt:1}}},{$group:{_id:null,extra:{$sum:{$subtract:["$n",1]}}}}],types:[{$group:{_id:{$type:"$principal"},n:{$sum:1}}}],negative:[{$match:{principal:{$lt:0}}},{$count:"n"}],category:[{$group:{_id:"$product",n:{$sum:1}}},{$sort:{_id:1}}]}}]).toArray());

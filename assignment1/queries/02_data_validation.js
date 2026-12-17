@@ -1,0 +1,2 @@
+const d=db.getSiblingDB("bdma_075036_a1");
+printjson(d.performances_raw.aggregate([{$facet:{duplicates:[{$group:{_id:"$eventId",n:{$sum:1}}},{$match:{n:{$gt:1}}},{$group:{_id:null,extra:{$sum:{$subtract:["$n",1]}}}}],types:[{$group:{_id:{$type:"$points"},n:{$sum:1}}}],negative:[{$match:{points:{$lt:0}}},{$count:"n"}],category:[{$group:{_id:"$role",n:{$sum:1}}},{$sort:{_id:1}}]}}]).toArray());
