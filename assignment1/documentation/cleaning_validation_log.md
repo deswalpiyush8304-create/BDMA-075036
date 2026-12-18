@@ -1,0 +1,2 @@
+# Cleaning and reconciliation
+Sequential exclusions (Python independently executed): 61 duplicate business IDs, 59 invalid numeric points, 56 null points, 59 invalid match references = 235. Raw flags overlap; 60 invalid match refs before deduplication. 5765 retained; point sum 86301; source ID sum 17293563. Atlas confirms zero invalid cleaned point/role values and zero broken performance relationships, valid 2025 match dates, 25 players per team. [Full results](../outputs/final_validation.json).

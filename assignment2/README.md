@@ -28,9 +28,12 @@ Portfolio manager compares product-level realised gross net return on principal:
 
 Personal leads. Investigate further before allocating; no funding costs, operational costs, timing or capital requirements included. No causal or real-world claim.
 
-Minimum 100 observations is a descriptive stability guard, not statistical significance. All segments have at least 3233 observations, so thresholds 500 and 3000 preserve rankings; 3250 excludes all. Threshold scripts provided; these sensitivity predictions follow from executed group counts, not separately executed threshold runs. Group first to compute denominators, filter sample size, calculate rates, sort. 
+Minimum 100 observations is a descriptive stability guard, not statistical significance. All segments have at least 3233 observations, so thresholds 500 and 3000 preserve rankings; 3250 excludes all. Threshold scripts provided; threshold coverage was separately executed in Atlas and confirmed. Group first to compute denominators, filter sample size, calculate rates, sort. 
 
 ## Reconciliation
 9705 unique loans; 1240 defaults; INR 533544000 principal and 581235089 receipts. Risk/product grouped totals reconcile. [Independent Python](../scripts/verify.py) matched group totals. [Generator](../scripts/generate.js) recreates raw data on empty databases. Run cleaning then analysis using mongosh connected to Atlas. Genuine screenshots remain pending.
 
 AI disclosure: ChatGPT assisted with synthetic data design, code, executing Atlas connector operations, independent Python verification and drafting documentation. Student should review and be able to explain every query. No screenshots have been generated or fabricated.
+
+## Additional evidence
+[Raw dataset table](data/raw/loans.csv) | [Cleaned dataset table](data/cleaned/loans.csv) | [Validation log](documentation/validation.md) | [Final Atlas checks](outputs/final_validation.json) | [Field profile queries](queries/03_field_profiles.js) | [Screenshot capture guide](screenshots/README.md). CSV is a readable reconstruction; regenerate original BSON using the generator. Python independently rerun on 18 December and matched source ID sums as well as totals.

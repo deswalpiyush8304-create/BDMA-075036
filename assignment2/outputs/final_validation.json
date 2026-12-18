@@ -1,0 +1,132 @@
+{
+  "validity": {
+    "n": 9705,
+    "principal": 533544000,
+    "received": 581235089,
+    "idSum": 48527323,
+    "invalid": 0
+  },
+  "risk": [
+    {
+      "_id": "High",
+      "n": 3233,
+      "defaults": 752,
+      "rate": 23.26012991030003
+    },
+    {
+      "_id": "Medium",
+      "n": 3236,
+      "defaults": 349,
+      "rate": 10.784919653893695
+    },
+    {
+      "_id": "Low",
+      "n": 3236,
+      "defaults": 139,
+      "rate": 4.295426452410383
+    }
+  ],
+  "product": [
+    {
+      "_id": "personal",
+      "n": 3235,
+      "principal": 177425000,
+      "received": 199021930,
+      "netReturn": 12.172427786388615
+    },
+    {
+      "_id": "education",
+      "n": 3236,
+      "principal": 178202000,
+      "received": 193556839,
+      "netReturn": 8.616535729116396
+    },
+    {
+      "_id": "auto",
+      "n": 3234,
+      "principal": 177917000,
+      "received": 188656320,
+      "netReturn": 6.036140447512042
+    }
+  ],
+  "thresholds": [
+    {
+      "minimum": 100,
+      "eligibleRiskGroups": 3,
+      "eligibleProductGroups": 3
+    },
+    {
+      "minimum": 500,
+      "eligibleRiskGroups": 3,
+      "eligibleProductGroups": 3
+    },
+    {
+      "minimum": 3000,
+      "eligibleRiskGroups": 3,
+      "eligibleProductGroups": 3
+    },
+    {
+      "minimum": 3250,
+      "eligibleRiskGroups": 0,
+      "eligibleProductGroups": 0
+    }
+  ],
+  "profiles": {
+    "loans_raw": {
+      "_id": null,
+      "n": 10000,
+      "_id_missing": 0,
+      "_id_null": 0,
+      "_id_empty": 0,
+      "loanId_missing": 0,
+      "loanId_null": 0,
+      "loanId_empty": 0,
+      "product_missing": 0,
+      "product_null": 0,
+      "product_empty": 0,
+      "risk_missing": 0,
+      "risk_null": 0,
+      "risk_empty": 0,
+      "principal_missing": 0,
+      "principal_null": 93,
+      "principal_empty": 0,
+      "received_missing": 0,
+      "received_null": 0,
+      "received_empty": 0,
+      "defaulted_missing": 0,
+      "defaulted_null": 0,
+      "defaulted_empty": 0,
+      "year_missing": 0,
+      "year_null": 0,
+      "year_empty": 0
+    },
+    "loans_clean": {
+      "_id": null,
+      "n": 9705,
+      "_id_missing": 0,
+      "_id_null": 0,
+      "_id_empty": 0,
+      "loanId_missing": 0,
+      "loanId_null": 0,
+      "loanId_empty": 0,
+      "product_missing": 0,
+      "product_null": 0,
+      "product_empty": 0,
+      "risk_missing": 0,
+      "risk_null": 0,
+      "risk_empty": 0,
+      "principal_missing": 0,
+      "principal_null": 0,
+      "principal_empty": 0,
+      "received_missing": 0,
+      "received_null": 0,
+      "received_empty": 0,
+      "defaulted_missing": 0,
+      "defaulted_null": 0,
+      "defaulted_empty": 0,
+      "year_missing": 0,
+      "year_null": 0,
+      "year_empty": 0
+    }
+  }
+}

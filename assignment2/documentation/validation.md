@@ -1,0 +1,2 @@
+# Cleaning and reconciliation
+Sequential exclusions (Python independently executed): 103 duplicate loan IDs, 99 invalid numeric values, 93 null numeric values = 295. Raw flags overlap; 100 negative principal rows before deduplication. 9705 retained, INR 533544000 principal and 581235089 receipts, 1240 defaults; source-ID sum 48527323. Atlas confirms zero invalid cleaned principal/category/outcome/year values in executed checks. All 3 risk tiers and all 3 products survive thresholds 100, 500, 3000; none at 3250. [Actual results](../outputs/final_validation.json).

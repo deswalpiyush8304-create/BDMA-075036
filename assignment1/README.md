@@ -19,3 +19,6 @@ Raw flags: 61 duplicate extra rows, 56 null points, 55 string points, 59 negativ
 Use [generator](../scripts/generate.js) only on empty dedicated databases. Run the cleaning script and queries with mongosh connected to Atlas. Do not rerun the generator on populated databases. Run Python independently. Genuine screenshot capture remains pending; JSON is executed output, not a screenshot.
 
 AI disclosure: ChatGPT assisted with synthetic data design, code, executing Atlas connector operations, independent Python verification and drafting documentation. Student should review and be able to explain every query. No screenshots have been generated or fabricated.
+
+## Additional evidence
+[Raw dataset tables](data/raw/) | [Cleaned performance table](data/cleaned/performances.csv) | [Cleaning log](documentation/cleaning_validation_log.md) | [Final Atlas checks](outputs/final_validation.json) | [Field profile queries](queries/03_field_profiles.js) | [Screenshot capture guide](screenshots/README.md). CSV is a readable reconstruction; regenerate original BSON using the generator. Python independently rerun on 18 December and matched source ID sums as well as totals.

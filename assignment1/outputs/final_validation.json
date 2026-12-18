@@ -1,0 +1,127 @@
+{
+  "validity": {
+    "n": 5765,
+    "points": 86301,
+    "idSum": 17293563,
+    "invalid": 0
+  },
+  "brokenPerformanceLinks": 0,
+  "players": {
+    "n": 500,
+    "teams": 20,
+    "minRoster": 25,
+    "maxRoster": 25,
+    "bad": 0
+  },
+  "matches": {
+    "n": 2000,
+    "invalid": 0
+  },
+  "basic": [
+    {
+      "eventId": 31,
+      "points": 30
+    },
+    {
+      "eventId": 62,
+      "points": 30
+    },
+    {
+      "eventId": 93,
+      "points": 30
+    },
+    {
+      "eventId": 124,
+      "points": 30
+    },
+    {
+      "eventId": 155,
+      "points": 30
+    }
+  ],
+  "profiles": {
+    "teams": {
+      "_id": null,
+      "n": 20,
+      "_id_missing": 0,
+      "_id_null": 0,
+      "_id_empty": 0,
+      "name_missing": 0,
+      "name_null": 0,
+      "name_empty": 0
+    },
+    "players": {
+      "_id": null,
+      "n": 500,
+      "_id_missing": 0,
+      "_id_null": 0,
+      "_id_empty": 0,
+      "teamId_missing": 0,
+      "teamId_null": 0,
+      "teamId_empty": 0,
+      "name_missing": 0,
+      "name_null": 0,
+      "name_empty": 0
+    },
+    "matches": {
+      "_id": null,
+      "n": 2000,
+      "_id_missing": 0,
+      "_id_null": 0,
+      "_id_empty": 0,
+      "home_missing": 0,
+      "home_null": 0,
+      "home_empty": 0,
+      "away_missing": 0,
+      "away_null": 0,
+      "away_empty": 0,
+      "day_missing": 0,
+      "day_null": 0,
+      "day_empty": 0
+    },
+    "performances_raw": {
+      "_id": null,
+      "n": 6000,
+      "_id_missing": 0,
+      "_id_null": 0,
+      "_id_empty": 0,
+      "eventId_missing": 0,
+      "eventId_null": 0,
+      "eventId_empty": 0,
+      "matchId_missing": 0,
+      "matchId_null": 0,
+      "matchId_empty": 0,
+      "playerId_missing": 0,
+      "playerId_null": 0,
+      "playerId_empty": 0,
+      "points_missing": 0,
+      "points_null": 56,
+      "points_empty": 0,
+      "role_missing": 0,
+      "role_null": 0,
+      "role_empty": 0
+    },
+    "performances_clean": {
+      "_id": null,
+      "n": 5765,
+      "_id_missing": 0,
+      "_id_null": 0,
+      "_id_empty": 0,
+      "eventId_missing": 0,
+      "eventId_null": 0,
+      "eventId_empty": 0,
+      "matchId_missing": 0,
+      "matchId_null": 0,
+      "matchId_empty": 0,
+      "playerId_missing": 0,
+      "playerId_null": 0,
+      "playerId_empty": 0,
+      "points_missing": 0,
+      "points_null": 0,
+      "points_empty": 0,
+      "role_missing": 0,
+      "role_null": 0,
+      "role_empty": 0
+    }
+  }
+}
