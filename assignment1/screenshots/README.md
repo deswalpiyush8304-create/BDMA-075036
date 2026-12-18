@@ -1,7 +1,15 @@
-# Genuine Atlas screenshot checklist
+# MongoDB Atlas screenshot evidence
 
-No screenshots have been captured by the current chat. The JSON outputs are genuine connector-returned results but are not screenshots. Open Atlas > Project 0 > Cluster0 > Data Explorer > bdma_075036_a1. Select the relevant raw or cleaned collection and open Aggregations. Paste stages from the linked JS queries into the pipeline editor, run them, and use Windows Win+Shift+S to capture the full query and visible result. Do not capture secrets. For a multi-stage pipeline, use the text editor mode if available, or capture successive visible stages and the output. Save PNGs and compile into PDF only after visual review.
+Seven student-supplied Atlas captures were visually reviewed against the executed query outputs. A supporting PDF, **Assignment-1-Atlas-Screenshot-Evidence.pdf**, was prepared in chat; binary upload to this repository is pending.
 
-Capture raw counts/types/duplicates, cleaning pipeline, cleaned counts and validity, match/player reference checks and top-team aggregation.
+| Capture | Observed result | Coverage |
+|---|---|---|
+| Raw count | 6000 | Complete count |
+| Missing/null/empty | 0 / 56 / 0 | Partial pipeline |
+| Duplicate business IDs | 61 | Partial pipeline |
+| Negative points | 59 | Complete visible query |
+| Match references | 60 | Lookup and count |
+| Cleaning count preview | 5765 | Final stages visible; not a reconciliation screenshot |
+| Team ranking | Team 1: 4404; Team 13: 4368 | Remaining results cropped |
 
-[Queries](../queries/) | [Actual outputs](../outputs/)
+Still required: raw type count (5889 int, 55 string, 56 null), full cleaned reconciliation (5765 unique, 86301 points), basic filter/projection/sort/limit, remaining ranking results, and full cleaning stages. Capture database/collection names where feasible. The connector-executed [JSON results](../outputs/final_validation.json) and [queries](../queries/) remain the authoritative complete numeric evidence. The screenshots show read-only count previews; the actual $out cleaning was separately executed on Atlas.
